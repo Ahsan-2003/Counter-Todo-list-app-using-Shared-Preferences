@@ -1,17 +1,63 @@
-# todo_tally_app
+# 📊 Counter & To-Do List App
 
-A new Flutter project.
+A simple Flutter app combining Counter and To-Do List with persistent local storage.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+### Counter
+- ➕ Increment / ➖ Decrement
+- 🔄 Reset to zero
+- 💾 Auto-saves value
 
-A few resources to get you started if this is your first Flutter project:
+### To-Do List
+- ➕ Add tasks
+- 🗑️ Delete tasks
+- 🧹 Clear all tasks
+- 💾 Auto-saves tasks
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🚀 Quick Start
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+# Clone repository
+git clone https://github.com/yourusername/counter-todo-app.git
+
+# Install dependencies
+flutter pub get
+
+# Run app
+flutter run
+```
+
+## 📁 Project Structure
+
+```
+lib/
+├── main.dart
+└── screens/
+    ├── home_screen.dart
+    ├── counter_screen.dart
+    └── todo_screen.dart
+```
+
+## 🛠️ Dependencies
+
+- `shared_preferences: ^2.2.2`
+
+## 📱 Screens
+
+1. **Home** - Navigate to Counter or To-Do List
+2. **Counter** - Increment/Decrement with auto-save
+3. **To-Do List** - Add/Delete tasks with auto-save
+
+## 💾 Data Persistence
+
+All data is automatically saved using SharedPreferences and persists after app restart.
+
+## 🎯 Key Concepts
+
+- `setState()` for state management
+- `SharedPreferences` for local storage
+- ListView for task display
+- Navigation between screens
+
+**Made with ❤️ using Flutter**
